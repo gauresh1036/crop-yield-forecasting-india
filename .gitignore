@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Large / regenerated artefacts
+configs/*.db
+configs/*.db-journal
+logs/
+data/raw/
+*.tmp
+catboost_info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
