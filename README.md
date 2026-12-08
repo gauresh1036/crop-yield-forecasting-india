@@ -6,9 +6,9 @@
 
 [![tests](https://github.com/gauresh1036/crop-yield-forecasting-india/actions/workflows/tests.yml/badge.svg)](https://github.com/gauresh1036/crop-yield-forecasting-india/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.13-3776AB?logo=python&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-3.3-189fdd)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.11%20%7C%20CUDA-EE4C2C?logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-dashboard-009688?logo=fastapi&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-3.3-189fdd.svg?style=flat)
+![PyTorch](https://img.shields.io/badge/PyTorch-CUDA%20GPU-EE4C2C.svg?style=flat&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-dashboard-009688.svg?style=flat&logo=fastapi&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 **20,249 records · 185 districts · 6 states · 6 crops · 2000–2019**
