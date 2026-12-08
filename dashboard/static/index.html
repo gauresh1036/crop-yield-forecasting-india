@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriVision v2 — Leakage-Audited Crop Yield Decision Support</title>
+  <meta name="description" content="Interactive district-level crop yield forecasting for India: honest out-of-time models, climate what-if analysis, 90% prediction intervals and SHAP explanations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/v2.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-container">
+      <div class="brand-icon">🌾</div>
+      <div>
+        <h1 class="brand-title">AgriVision v2</h1>
+        <div class="brand-subtitle">Leakage-audited crop yield forecasting • 185 Indian districts</div>
+      </div>
+    </div>
+    <div class="kpi-strip">
+      <span class="badge-pill status-live">Models live</span>
+      <span class="badge-pill">20,249 records • 6 states • 6 crops</span>
+      <span class="badge-pill">Test R² 0.70 (RF) • 0.72 (XGB) • 0.76 (Deep)</span>
+    </div>
+  </header>
+
+  <main class="dashboard-container">
+
+    <!-- KEY FINDINGS -->
+    <section class="module-section">
+      <div class="section-header"><div>
+        <h2 class="section-title"><span>🔍</span> Key findings</h2>
+        <p class="section-desc">Every number is measured on unseen years (2016–2019) after a full leakage audit.</p>
+      </div></div>
+      <div class="findings-grid">
+        <div class="glass-panel stat-card"><div class="stat-value" id="f-deep">0.761</div><div class="stat-label">Test R² — deep network<br><span>(GRU + embeddings, RTX 5070)</span></div></div>
+        <div class="glass-panel stat-card"><div class="stat-value" id="f-excl">0.816</div><div class="stat-label">R² excluding the record 2016<br><span>Tamil Nadu monsoon failure</span></div></div>
+        <div class="glass-panel stat-card"><div class="stat-value" id="f-loyo">0.752</div><div class="stat-label">Leave-one-year-out R²<br><span>2002–2019, history masked</span></div></div>
+        <div class="glass-panel stat-card"><div class="stat-value">91.7%</div><div class="stat-label">Coverage of 90% intervals<br><span>split-conformal, per crop</span></div></div>
+      </div>
+      <div class="glass-panel" style="margin-top:16px">
+        <div class="advisory-title">How evaluation shortcuts inflate accuracy (same XGBoost model)</div>
+        <div class="chart-wrapper small"><canvas id="inflationChart"></canvas></div>
+      </div>
+    </section>
+
+    <!-- SIMULATOR -->
+    <section class="module-section">
+      <div class="section-header"><div>
+        <h2 class="section-title"><span>⚡</span> Climate what-if simulator</h2>
+        <p class="section-desc">Pick a production unit, shift the climate, and see the model's climate-only effect, a 90% prediction interval and what drove the change.</p>
+      </div></div>
+
+      <div class="simulator-grid">
+        <div class="glass-panel">
+          <h3 class="panel-title">📍 Production unit</h3>
+          <div class="form-group"><label class="form-label" for="select-state">State</label><select id="select-state" class="form-select"></select></div>
+          <div class="form-group"><label class="form-label" for="select-district">District</label><select id="select-district" class="form-select"></select></div>
+          <div class="form-group"><label class="form-label" for="select-crop">Crop</label><select id="select-crop" class="form-select"></select></div>
+          <div class="form-group"><label class="form-label" for="select-season">Season</label><select id="select-season" class="form-select"></select></div>
+          <div class="unit-facts" id="unit-facts"></div>
+          <div class="chart-wrapper mini"><canvas id="historyChart"></canvas></div>
+        </div>
+
+        <div class="glass-panel">
+          <h3 class="panel-title">🌡 Climate shift</h3>
+          <div class="form-group"><label class="form-label" for="slider-temp"><span>Warming (ΔT, °C)</span><span id="val-temp" class="label-val">0.0 °C</span></label>
+            <input type="range" id="slider-temp" class="custom-slider" min="-2" max="5" step="0.1" value="0"></div>
+          <div class="form-group"><label class="form-label" for="slider-rain"><span>Seasonal rainfall change</span><span id="val-rain" class="label-val">0%</span></label>
+            <input type="range" id="slider-rain" class="custom-slider" min="-60" max="60" step="1" value="0"></div>
+          <div class="form-group"><label class="form-label" for="slider-dry"><span>Dry-day change</span><span id="val-dry" class="label-val">0%</span></label>
+            <input type="range" id="slider-dry" class="custom-slider" min="-50" max="100" step="1" value="0"></div>
+          <div class="form-group"><label class="form-label" for="slider-irrig"><span>Irrigation coverage</span><span id="val-irrig" class="label-val">—</span></label>
+            <input type="range" id="slider-irrig" class="custom-slider" min="0" max="100" step="1" value="50"></div>
+          <div class="preset-row">
+            <button class="filter-btn" data-preset="0,0,0">Today</button>
+            <button class="filter-btn" data-preset="1.1,5,15">SSP2-4.5-like 2040</button>
+            <button class="filter-btn" data-preset="1.9,9,33">SSP5-8.5-like 2040</button>
+            <button class="filter-btn" data-preset="1,-30,40">Drought year</button>
+          </div>
+          <p class="hint">Heat days, degree days, GDD and VPD are re-counted from daily ERA5 data for the chosen warming — the same method as the paper's scenarios.</p>
+        </div>
+
+        <div class="glass-panel results-container">
+          <h3 class="panel-title">📊 Result</h3>
+          <div class="baseline-strip"><span>Observed mean yield 2015–19</span><span id="res-baseline" class="baseline-val">—</span></div>
+          <div class="dual-model-cards">
+            <div class="model-result-card champion">
+              <div class="model-header"><span class="model-badge">Random Forest</span><span class="muted">CV champion</span></div>
+              <div id="res-rf" class="yield-display">—</div><div class="yield-unit">t/ha under these conditions</div>
+              <div id="res-rf-effect" class="delta-tag">—</div>
+              <div id="res-interval" class="ci-text">90% interval —</div>
+            </div>
+            <div class="model-result-card xgb">
+              <div class="model-header"><span class="model-badge">XGBoost</span><span class="muted">cross-check</span></div>
+              <div id="res-xgb" class="yield-display">—</div><div class="yield-unit">t/ha under these conditions</div>
+              <div id="res-xgb-effect" class="delta-tag">—</div>
+              <div class="ci-text">Climate-only effect vs no change</div>
+            </div>
+          </div>
+          <div id="res-risk-banner" class="risk-banner"><span>🌦</span><div><div id="res-risk-level" style="font-weight:700">—</div><div id="res-projected" style="font-size:11.5px;opacity:.9">—</div></div></div>
+          <div class="factors-breakdown"><div class="advisory-title">Change in SHAP attribution by feature family (XGBoost, t/ha, incl. interactions)</div><div id="res-factors-list"></div></div>
+          <div class="advisory-box"><div class="advisory-title">Context notes</div><div id="res-notes" class="advisory-list"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENARIOS -->
+    <section class="module-section">
+      <div class="section-header"><div>
+        <h2 class="section-title"><span>📈</span> Climate scenarios to 2040</h2>
+        <p class="section-desc">Stylised IPCC AR6-informed warming (not downscaled CMIP6). Climate-only effect on average yield; technology and history held at 2020.</p>
+      </div></div>
+      <div class="glass-panel">
+        <div class="cmip6-controls" id="crop-buttons"></div>
+        <div class="chart-wrapper"><canvas id="scenarioChart"></canvas></div>
+      </div>
+    </section>
+
+    <!-- LEADERBOARD -->
+    <section class="module-section">
+      <div class="section-header"><div>
+        <h2 class="section-title"><span>🏆</span> Honest benchmark — test years 2016–2019</h2>
+        <p class="section-desc">Champion chosen on rolling cross-validation (never on the test set). Skill = MSE reduction versus a 3-year moving average.</p>
+      </div></div>
+      <div class="glass-panel table-responsive">
+        <table class="styled-table">
+          <thead><tr><th>#</th><th>Model</th><th>Family</th><th>CV R²</th><th>Test R²</th><th>RMSE</th><th>MAE</th><th>Skill</th></tr></thead>
+          <tbody id="leaderboard-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>AgriVision v2 • Amrita Vishwa Vidyapeetham, Coimbatore • Leakage-audited benchmark for district-level crop yield forecasting in India</p>
+    <p style="margin-top:4px;opacity:.6">Data: DES crop statistics, ECMWF ERA5, NASA MODIS • Models: Random Forest, XGBoost, LightGBM, CatBoost, GRU (PyTorch)</p>
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
