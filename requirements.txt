@@ -1,0 +1,23 @@
+# Versions used to produce every published result (Python 3.13).
+numpy==2.3.5
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.8.0
+xgboost==3.3.0
+lightgbm==4.7.0
+catboost==1.2.10
+optuna==5.0.0
+shap==0.52.0
+joblib==1.5.3
+matplotlib==3.10.9
+
+# Interactive dashboard
+fastapi==0.115.0
+uvicorn==0.30.6
+httpx==0.28.1
+
+# Tests
+pytest>=8
+
+# Deep-learning baseline (optional; CUDA 12.8 build used for the RTX 5070):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
