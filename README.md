@@ -21,7 +21,7 @@
 
 ## ✨ Highlights
 
-| | |
+| What | Why it matters |
 |---|---|
 | 🔍 **Leakage audit** | We audited our own earlier pipeline and found that it inflated its score. On the same model, common evaluation shortcuts raise R² from **0.726 to 0.856**. |
 | 🧪 **Honest benchmark** | 10 learners, 3 cross-fitted ensembles and 5 naive baselines. Strict out-of-time test, champion chosen on cross-validation, test used once. |
