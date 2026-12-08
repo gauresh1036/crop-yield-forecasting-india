@@ -1,0 +1,16 @@
+key,Model,R2,RMSE,MAE,MAPE_pct,rRMSE_pct,NRMSE_pct,Pearson_r,n_trials
+random_forest,Random Forest,0.7649,0.7205,0.4691,34.4064,33.9958,7.3297,0.8762,100.0
+catboost,CatBoost,0.7632,0.723,0.4691,35.3326,34.1133,7.355,0.8738,100.0
+voting,Voting Ensemble (XGB+LGBM+CatBoost),0.7626,0.7239,0.4657,34.5477,34.1565,7.3643,0.8734,
+lightgbm,LightGBM,0.761,0.7264,0.4641,33.9768,34.2756,7.39,0.8724,100.0
+xgboost,XGBoost,0.7571,0.7324,0.471,35.0155,34.5564,7.4506,0.8702,100.0
+naive_roll3,Naive: 3-year moving average,0.7483,0.7454,0.4611,32.3641,35.1714,7.5831,0.8675,
+extra_trees,Extra Trees,0.7467,0.7478,0.4692,34.3898,35.2839,7.6074,0.8642,100.0
+weighted,Weighted Ensemble (cross-fitted NNLS),0.7459,0.749,0.4756,34.5652,35.3423,7.62,0.8644,
+naive_mean3,"Naive: mean of past mean, 3-yr average, trend",0.742,0.7547,0.4661,32.0907,35.61,7.6777,0.867,
+naive_trend,Naive: district linear trend,0.7361,0.7634,0.4819,34.9621,36.0175,7.7656,0.8601,
+ridge,Ridge Regression (linear),0.7359,0.7635,0.4917,39.0086,36.0265,7.7675,0.8586,20.0
+mlp,Neural Network (MLP),0.729,0.7735,0.4938,35.2211,36.4961,7.8688,0.8543,30.0
+stacking,Stacking Ensemble (cross-fitted Ridge),0.7054,0.8065,0.5059,36.6327,38.051,8.204,0.8424,
+naive_lag1,Naive: last year's yield,0.6939,0.8221,0.5071,34.1366,38.7908,8.3635,0.8393,
+naive_hist,Naive: district past mean,0.6583,0.8686,0.5336,33.0883,40.9822,8.836,0.8359,

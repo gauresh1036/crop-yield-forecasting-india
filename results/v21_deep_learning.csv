@@ -1,0 +1,3 @@
+Model,CV_R2,CV_RMSE,Test_R2_all,Test_RMSE_all,Test_MAE_all,Test_R2_excl_TN2016,Anomaly_R2_all,Anomaly_R2_excl_TN2016
+Deep learning: GRU (monthly weather) + MLP + embeddings,0.7617,0.7253,0.761,0.7644,0.4945,0.816,0.2709,0.2737
+Deep learning: MLP + embeddings (no GRU),0.7634,0.7228,0.7579,0.7693,0.4882,0.8229,0.2615,0.3011

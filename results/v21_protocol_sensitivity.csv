@@ -1,0 +1,6 @@
+Protocol,Test_R2,Test_RMSE,CV_R2
+"Original Phase E (same-year lag leak, district-block CV)",0.7353,0.8045,0.8317
+"Same XGBoost, buggy lags reproduced",0.7349,0.8051,
+"Same XGBoost, corrected season lags",0.7145,0.8354,
+"v2.1 champion (Random Forest), one-year-ahead hindcast",0.7042,0.8505,0.7649
+"v2.1 champion, fixed origin (history frozen at 2015)",0.6933,0.866,

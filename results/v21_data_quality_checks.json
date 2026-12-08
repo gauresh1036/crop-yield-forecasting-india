@@ -1,0 +1,9 @@
+{
+  "missing_pct": {
+    "main dataset (all columns)": 0.0,
+    "season-specific temperature (ERA5 daily)": 0.7842664092664092,
+    "irrigation imputed (flag)": 23.843152748283867,
+    "yield history: no previous-year yield": 12.741369944194775,
+    "yield history: no past data at all": 7.63988345103462
+  }
+}

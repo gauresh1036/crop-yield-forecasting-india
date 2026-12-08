@@ -1,0 +1,12 @@
+Test,N,R2_own_records,RMSE_own_records,R2_cold_start,RMSE_cold_start,R2_naive_crop_season_mean
+Held-out state: Gujarat,782,0.496,0.5874,-0.2534,0.9263,-0.1756
+Held-out state: Karnataka,1037,0.7694,0.6665,0.2261,1.2209,0.2129
+Held-out state: Madhya Pradesh,927,0.4828,0.7587,0.0737,1.0153,0.0088
+Held-out state: Maharashtra,1077,0.6109,0.5968,0.039,0.938,-0.2075
+Held-out state: Punjab,195,0.6133,0.5487,-1.8029,1.4773,-7.1519
+Held-out state: Tamil Nadu,642,0.5126,1.7352,-0.2456,2.7739,-0.3237
+Held-out districts fold 1,932,0.7084,0.7984,0.6082,0.9255,0.1946
+Held-out districts fold 2,947,0.7631,0.7466,0.6104,0.9573,0.2632
+Held-out districts fold 3,895,0.7106,0.8585,0.6019,1.0068,0.2165
+Held-out districts fold 4,930,0.7098,0.8078,0.5555,0.9997,0.2354
+Held-out districts fold 5,956,0.7412,0.8594,0.6197,1.0418,0.2059

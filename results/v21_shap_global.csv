@@ -1,0 +1,37 @@
+Feature,Mean_abs_SHAP
+State_te,0.0859
+Yield_Roll3,0.07341
+Crop_te,0.06641
+Irrigation_Coverage,0.05979
+Yield_HistCount,0.04843
+Yield_Lag1,0.04648
+Year,0.03781
+Yield_Lag2,0.02374
+Yield_HistMean,0.02267
+Soil pH,0.02236
+Dry_Days_Count,0.0219
+NDVI,0.01848
+NDVI_range,0.01785
+Area,0.01643
+Yield_TrendPred,0.01624
+District_te,0.01623
+Temp_Range,0.0153
+GDD,0.01435
+Irrig_Imputed,0.01409
+Extreme_Heat_Days_40,0.01372
+Minimum Temperature - tasmin (C),0.01328
+NDVI_min,0.01267
+SPI-3,0.01233
+Rainfall (mm),0.0121
+Mean Temperature - tas (C),0.0107
+Season_te,0.00909
+SPI3_x_IrrigFrac,0.00879
+NDVI_peak,0.00821
+HeatStress_x_RainfedFrac,0.00736
+GDD_x_NDVI_peak,0.00733
+Heat_Stress_Days_35,0.00688
+VPD,0.00569
+VPD_x_DryDays,0.00559
+Maximum Temperature - tasmax (C),0.00474
+Rainfall_Sq,0.00193
+Area_Log,0.00158

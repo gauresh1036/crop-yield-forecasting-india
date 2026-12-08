@@ -1,0 +1,8 @@
+Scenario,N_features,R2,RMSE,MAE,MAPE_pct,rRMSE_pct,NRMSE_pct,Pearson_r,Skill_vs_Roll3
+Pre-season (before sowing),14,0.6982,0.859,0.5336,35.6763,38.1088,8.7745,0.8457,0.0082
+At sowing (+pre-season rain),15,0.7044,0.8501,0.5329,35.8277,37.7115,8.683,0.8476,0.0287
+1 month after sowing,17,0.7051,0.8491,0.5294,35.5759,37.6678,8.6729,0.8474,0.031
+2 months after sowing,19,0.7026,0.8527,0.5284,35.6332,37.8294,8.7101,0.8456,0.0226
+3 months after sowing,21,0.7017,0.854,0.5295,35.4979,37.8865,8.7233,0.8453,0.0197
+"End of season, no satellite NDVI",44,0.7223,0.824,0.5172,35.9031,36.554,8.4165,0.8541,0.0874
+"End of season, all features",36,0.7243,0.821,0.5173,34.7252,36.423,8.3863,0.8563,0.094

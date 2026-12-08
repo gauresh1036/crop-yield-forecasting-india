@@ -1,0 +1,7 @@
+Family,Mean_abs_SHAP
+Yield history,0.23097
+Location/crop encodings,0.17764
+Climate/weather,0.15467
+Soil & irrigation,0.09624
+Satellite NDVI,0.06453
+Year/area,0.05582

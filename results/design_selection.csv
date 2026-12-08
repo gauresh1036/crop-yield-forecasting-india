@@ -1,0 +1,13 @@
+step,blocks,lin_base,no_year,recency_h,dup_w,n_features,R2,RMSE,MAE
+core (v2.1 corrected data + fixes),core,False,False,,1.0,36,0.75648,0.73325,0.46793
+try two-stage linear history baseline,core,True,False,,1.0,36,0.76332,0.72288,0.46874
+try +HIST2 on [core],HIST2,True,False,,1.0,40,0.74211,0.75457,0.47308
+try +NEM on [core],NEM,True,False,,1.0,37,0.76151,0.72563,0.47037
+try +KDD on [core],KDD,True,False,,1.0,38,0.76144,0.72574,0.46888
+try +MONTHLY on [core],MONTHLY,True,False,,1.0,47,0.75138,0.74088,0.47293
+try +DEV on [core],DEV,True,False,,1.0,48,0.75364,0.73751,0.4673
+try +REG on [core],REG,True,False,,1.0,45,0.75266,0.73898,0.46817
+try no_year=True,core,True,True,,1.0,35,0.75283,0.73873,0.46949
+try recency_h=8,core,True,False,8.0,1.0,36,0.75987,0.72812,0.46967
+try recency_h=4,core,True,False,4.0,1.0,36,0.75836,0.73042,0.47177
+try dup_w=0.5,core,True,False,,0.5,36,0.76023,0.72759,0.47038

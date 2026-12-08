@@ -1,0 +1,17 @@
+Yield history,Data sources,N_features,R2,RMSE,MAE,MAPE_pct,rRMSE_pct,NRMSE_pct,Pearson_r
+without yield history,Base only,5,0.2193,1.3815,0.979,81.1452,61.2887,14.1116,0.5174
+without yield history,Climate,18,0.4984,1.1074,0.8066,69.2963,49.1272,11.3114,0.7106
+without yield history,Soil+Irrigation,8,0.4762,1.1317,0.7672,56.7649,50.2038,11.5593,0.7231
+without yield history,NDVI,9,0.3917,1.2195,0.8764,71.6767,54.1017,12.4568,0.6318
+without yield history,Climate + Soil+Irrigation,23,0.6142,0.9712,0.6855,56.6038,43.084,9.92,0.788
+without yield history,Climate + NDVI,23,0.5935,0.9969,0.7183,58.282,44.2276,10.1833,0.7719
+without yield history,Soil+Irrigation + NDVI,12,0.615,0.9702,0.6844,52.4661,43.0389,9.9096,0.7852
+without yield history,All three,28,0.6652,0.9047,0.6368,50.7194,40.1351,9.241,0.816
+with yield history,Base only,13,0.7073,0.846,0.5291,35.3757,37.5314,8.6415,0.8492
+with yield history,Climate,26,0.723,0.823,0.5177,35.3918,36.5104,8.4064,0.8549
+with yield history,Soil+Irrigation,16,0.7004,0.8558,0.5346,35.5325,37.9673,8.7419,0.8476
+with yield history,NDVI,17,0.7035,0.8514,0.5263,35.3525,37.7718,8.6969,0.8471
+with yield history,Climate + Soil+Irrigation,31,0.7213,0.8255,0.5189,35.1075,36.6204,8.4318,0.8544
+with yield history,Climate + NDVI,31,0.7317,0.81,0.5127,35.0923,35.932,8.2733,0.8595
+with yield history,Soil+Irrigation + NDVI,20,0.701,0.855,0.5294,35.3212,37.9309,8.7335,0.8467
+with yield history,All three,36,0.7243,0.821,0.5173,34.7252,36.423,8.3863,0.8563

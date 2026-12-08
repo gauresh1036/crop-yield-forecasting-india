@@ -1,0 +1,7 @@
+Scenario,Irrigation band,Baseline_Yield,Champion_Projected_Yield,Champion_Pct_Change
+SSP2-4.5 (Moderate),under 30%,689.511,679.476,-1.455
+SSP2-4.5 (Moderate),30-60%,1171.137,1160.172,-0.936
+SSP2-4.5 (Moderate),over 60%,1218.093,1212.551,-0.455
+SSP5-8.5 (High Emissions),under 30%,689.511,674.401,-2.191
+SSP5-8.5 (High Emissions),30-60%,1171.137,1153.895,-1.472
+SSP5-8.5 (High Emissions),over 60%,1218.093,1210.18,-0.65

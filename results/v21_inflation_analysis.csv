@@ -1,0 +1,5 @@
+Protocol,R2,RMSE
+Random 5-fold split + same-year lag leak + in-sample encodings (common in literature),0.8556,0.5149
+"Random 5-fold split, corrected features",0.8148,0.5831
+Out-of-time test 2016-2019 + same-year lag leak,0.7403,0.7969
+"Out-of-time test 2016-2019, corrected (this study)",0.7258,0.8187

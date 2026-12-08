@@ -1,0 +1,13 @@
+Scenario,State,Year,Baseline_Yield,Champion_Projected_Yield,XGBoost_Projected_Yield,Champion_With_NDVI_Decline,Champion_Yield_Delta,Champion_Pct_Change,XGBoost_Yield_Delta,XGBoost_Pct_Change,Champion_NDVIdecline_Yield_Delta,Champion_NDVIdecline_Pct_Change
+SSP2-4.5 (Moderate),Gujarat,2040,2.0595,2.0496,2.0524,2.0444,-0.0099,-0.482,-0.0071,-0.3444,-0.0151,-0.7346
+SSP2-4.5 (Moderate),Karnataka,2040,1.9278,1.9173,1.9234,1.9106,-0.0106,-0.5473,-0.0045,-0.2323,-0.0172,-0.8927
+SSP2-4.5 (Moderate),Madhya Pradesh,2040,2.1204,2.1115,2.1042,2.1092,-0.0088,-0.4156,-0.0162,-0.7631,-0.0111,-0.5249
+SSP2-4.5 (Moderate),Maharashtra,2040,1.2944,1.2729,1.2681,1.2641,-0.0215,-1.6645,-0.0263,-2.0344,-0.0303,-2.3371
+SSP2-4.5 (Moderate),Punjab,2040,4.1834,4.1813,4.1894,4.1868,-0.0021,-0.0503,0.0059,0.1416,0.0034,0.0803
+SSP2-4.5 (Moderate),Tamil Nadu,2040,3.6549,3.5968,3.6145,3.5866,-0.0581,-1.5892,-0.0404,-1.1044,-0.0683,-1.8687
+SSP5-8.5 (High Emissions),Gujarat,2040,2.0595,2.0561,2.0625,2.0456,-0.0034,-0.164,0.003,0.1443,-0.014,-0.678
+SSP5-8.5 (High Emissions),Karnataka,2040,1.9278,1.9115,1.9215,1.8965,-0.0163,-0.8472,-0.0064,-0.3299,-0.0313,-1.6239
+SSP5-8.5 (High Emissions),Madhya Pradesh,2040,2.1204,2.1103,2.1032,2.1057,-0.0101,-0.4744,-0.0171,-0.8085,-0.0146,-0.6908
+SSP5-8.5 (High Emissions),Maharashtra,2040,1.2944,1.2631,1.2585,1.2423,-0.0313,-2.4162,-0.0359,-2.7762,-0.0521,-4.0279
+SSP5-8.5 (High Emissions),Punjab,2040,4.1834,4.1832,4.209,4.1906,-0.0003,-0.0063,0.0256,0.6114,0.0071,0.1699
+SSP5-8.5 (High Emissions),Tamil Nadu,2040,3.6549,3.5443,3.5893,3.5137,-0.1106,-3.0255,-0.0656,-1.7956,-0.1412,-3.8624

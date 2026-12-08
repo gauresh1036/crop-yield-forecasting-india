@@ -1,0 +1,6 @@
+comparison,R2_a,R2_b,diff,ci_lo,ci_hi,p_value
+nohist_climate vs nohist_base,0.4984,0.2193,0.2791,0.2323,0.3293,0.0
+nohist_all vs nohist_climate,0.6652,0.4984,0.1668,0.1315,0.2096,0.0
+hist_climate vs hist_base,0.723,0.7073,0.0157,0.0112,0.0207,0.0
+hist_all vs hist_climate,0.7243,0.723,0.0013,-0.0035,0.0049,0.526
+hist_all vs hist_base,0.7243,0.7073,0.017,0.011,0.0225,0.0

@@ -1,0 +1,9 @@
+Model,R2,RMSE,MAE,MAPE_pct,NRMSE_pct,Pearson_r
+Voting (XGB+LGBM+CB),0.7353,0.8045,0.5124,35.58,8.22,0.8603
+XGBoost (Optuna),0.7349,0.8051,0.519,36.76,8.22,0.8594
+CatBoost (Optuna),0.7324,0.8089,0.5138,34.63,8.26,0.8595
+Stacking (RidgeCV Meta),0.7313,0.8105,0.5152,36.95,8.28,0.8575
+Weighted Voting (Optimized),0.7292,0.8136,0.5098,36.11,8.31,0.8559
+LightGBM (Optuna),0.7264,0.8178,0.5203,36.49,8.35,0.8552
+Extra Trees (Optuna),0.7202,0.827,0.5176,37.75,8.45,0.8501
+Random Forest (Optuna),0.7111,0.8404,0.5338,39.73,8.58,0.8442

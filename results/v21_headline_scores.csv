@@ -1,0 +1,4 @@
+Model,Test_R2_all,Test_RMSE_all,Test_R2_excl_TN2016,Test_RMSE_excl_TN2016,Anomaly_R2_all,Anomaly_R2_excl_TN2016
+XGBoost,0.7258,0.8187,0.8008,0.6977,0.1635,0.2137
+Random Forest,0.7042,0.8505,0.7805,0.7323,0.0974,0.1336
+Naive 3-year average,0.6957,0.8625,0.7792,0.7344,0.0716,0.1287

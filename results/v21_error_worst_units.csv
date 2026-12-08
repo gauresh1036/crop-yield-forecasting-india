@@ -1,0 +1,21 @@
+State,District,Crop,Season,N,MAE,Bias,MeanYield
+Tamil Nadu,THIRUVARUR,Maize,Kharif,1,3.997,-3.997,8.71
+Gujarat,SABAR KANTHA,Maize,Rabi,3,3.635,-1.246,7.1
+Tamil Nadu,TIRUNELVELI,Maize,Rabi,4,3.627,0.228,4.802
+Tamil Nadu,PERAMBALUR,Maize,Kharif,2,3.434,0.641,5.095
+Tamil Nadu,TIRUPPUR,Maize,Rabi,4,3.378,-1.149,7.36
+Tamil Nadu,KANNIYAKUMARI,Maize,Rabi,3,3.371,0.745,5.0
+Tamil Nadu,ERODE,Maize,Rabi,4,3.278,-0.728,6.008
+Tamil Nadu,DINDIGUL,Maize,Rabi,4,3.149,0.319,6.002
+Tamil Nadu,TIRUVANNAMALAI,Maize,Rabi,4,3.09,0.212,4.72
+Tamil Nadu,THENI,Maize,Rabi,4,2.901,-0.12,5.958
+Madhya Pradesh,BURHANPUR,Maize,Summer,2,2.832,-2.832,5.81
+Tamil Nadu,THIRUVALLUR,Maize,Kharif,2,2.799,0.049,7.0
+Tamil Nadu,THIRUVALLUR,Maize,Rabi,4,2.797,-0.388,5.765
+Tamil Nadu,COIMBATORE,Maize,Rabi,4,2.74,-0.057,5.418
+Tamil Nadu,ERODE,Rice,Kharif,1,2.722,2.722,2.26
+Tamil Nadu,PERAMBALUR,Maize,Rabi,4,2.684,-0.163,5.418
+Tamil Nadu,PUDUKKOTTAI,Maize,Rabi,4,2.674,-0.201,5.418
+Tamil Nadu,TIRUCHIRAPPALLI,Maize,Rabi,4,2.67,-0.149,5.418
+Tamil Nadu,KARUR,Maize,Rabi,4,2.653,-0.139,5.415
+Tamil Nadu,SIVAGANGA,Maize,Rabi,4,2.637,-0.056,5.268
