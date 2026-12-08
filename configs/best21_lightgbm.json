@@ -1,0 +1,27 @@
+{
+  "model": "lightgbm",
+  "tag": "8e7a2607",
+  "best_trial": 94,
+  "cv": {
+    "MAE": 0.4646763615372907,
+    "MAPE_pct": 34.00932792630397,
+    "NRMSE_pct": 7.3780100678761205,
+    "Pearson_r": 0.8728156823565737,
+    "R2": 0.761758966499275,
+    "RMSE": 0.7252583896722227,
+    "rRMSE_pct": 34.21997767388435
+  },
+  "params": {
+    "n_estimators": 829,
+    "num_leaves": 112,
+    "max_depth": 6,
+    "learning_rate": 0.007822362395108504,
+    "min_child_samples": 5,
+    "subsample": 0.7087499869833135,
+    "colsample_bytree": 0.9155710198114584,
+    "reg_alpha": 4.3315805089491075,
+    "reg_lambda": 3.4251115726752084,
+    "subsample_freq": 1
+  },
+  "n_trials": 100
+}

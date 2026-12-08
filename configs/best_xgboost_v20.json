@@ -1,0 +1,24 @@
+{
+  "model": "xgboost",
+  "best_trial": 96,
+  "cv": {
+    "MAE": 0.45917877047261035,
+    "MAPE_pct": 34.462312762098875,
+    "NRMSE_pct": 7.395845378049091,
+    "Pearson_r": 0.8732050836079547,
+    "R2": 0.7606057453743799,
+    "RMSE": 0.7270116006622257
+  },
+  "params": {
+    "n_estimators": 773,
+    "max_depth": 7,
+    "learning_rate": 0.02698617491802274,
+    "subsample": 0.5024003196548681,
+    "colsample_bytree": 0.9643810001571002,
+    "min_child_weight": 2,
+    "gamma": 0.4733382516057929,
+    "reg_alpha": 1.2512887189911417,
+    "reg_lambda": 3.3655095363927176e-08
+  },
+  "n_trials": 101
+}

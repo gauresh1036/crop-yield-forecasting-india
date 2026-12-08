@@ -1,0 +1,22 @@
+{
+  "model": "random_forest",
+  "tag": "8e7a2607",
+  "best_trial": 95,
+  "cv": {
+    "MAE": 0.4684376370997304,
+    "MAPE_pct": 34.48649872106268,
+    "NRMSE_pct": 7.2924429867314675,
+    "Pearson_r": 0.877453883446794,
+    "R2": 0.7672529622726887,
+    "RMSE": 0.7168471455957033,
+    "rRMSE_pct": 33.82310865643228
+  },
+  "params": {
+    "n_estimators": 180,
+    "max_depth": 29,
+    "min_samples_split": 2,
+    "min_samples_leaf": 11,
+    "max_features": 0.9912081840928566
+  },
+  "n_trials": 100
+}

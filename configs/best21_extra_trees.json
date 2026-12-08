@@ -1,0 +1,22 @@
+{
+  "model": "extra_trees",
+  "tag": "8e7a2607",
+  "best_trial": 9,
+  "cv": {
+    "MAE": 0.46885928168003377,
+    "MAPE_pct": 34.39093337172982,
+    "NRMSE_pct": 7.604186926924912,
+    "Pearson_r": 0.8642739310740369,
+    "R2": 0.7469282631112832,
+    "RMSE": 0.7474915749167188,
+    "rRMSE_pct": 35.269009458307885
+  },
+  "params": {
+    "n_estimators": 448,
+    "max_depth": 13,
+    "min_samples_split": 14,
+    "min_samples_leaf": 9,
+    "max_features": 0.3478835644204217
+  },
+  "n_trials": 100
+}
