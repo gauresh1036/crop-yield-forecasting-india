@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "How Much Do Multi-Source Data and Machine Learning Really Add? A Leakage-Audited Benchmark for District-Level Crop Yield Forecasting in India"
+type: software
+authors:
+  - given-names: Gauresh
+    family-names: N
+    email: gauresh1036@gmail.com
+    affiliation: "Amrita Vishwa Vidyapeetham, Coimbatore"
+  - given-names: Amudhan
+    family-names: SS
+    affiliation: "Amrita Vishwa Vidyapeetham, Coimbatore"
+  - given-names: Hari Haran
+    family-names: V
+    affiliation: "Amrita Vishwa Vidyapeetham, Coimbatore"
+  - given-names: Madhu Shree
+    family-names: KM
+    affiliation: "Amrita Vishwa Vidyapeetham, Coimbatore"
+  - given-names: Sania
+    family-names: S
+    affiliation: "Amrita Vishwa Vidyapeetham, Coimbatore"
+  - given-names: Avantika
+    family-names: G
+    affiliation: "Amrita Vishwa Vidyapeetham, Coimbatore"
+  - given-names: M.
+    family-names: Anbazhagan
+    affiliation: "Department of Computer Science and Engineering, Amrita Vishwa Vidyapeetham, Coimbatore"
+repository-code: "https://github.com/gauresh1036/crop-yield-forecasting-india"
+license: MIT
+version: "2.1"
+date-released: "2026-12-08"
+keywords:
+  - crop yield forecasting
+  - data leakage
+  - machine learning
+  - deep learning
+  - conformal prediction
+  - India
